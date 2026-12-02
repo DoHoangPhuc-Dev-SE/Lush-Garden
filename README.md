@@ -1,3 +1,9 @@
+# Lush Garden
+
+Giao diện Dashboard
+
+<img width="1440" height="1024" alt="Dashboard Lush Garden" src="https://github.com/user-attachments/assets/0ad4bc97-d815-46ed-b661-5ad6c2595263" />
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
